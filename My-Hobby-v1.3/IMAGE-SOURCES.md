@@ -1,0 +1,1 @@
+Images in this review build are cropped from the user-supplied English Language for Kazakhstan Grade 4, Express Publishing, 2025, pp. 31, 32, 36, 39. They are not represented as open-licensed images. Before publicly publishing this build, obtain permission or replace them with appropriately licensed alternatives.
