@@ -14,3 +14,45 @@ body{background:radial-gradient(ellipse at 10% 0%,#e9f5ed 0,transparent 36%),rad
 
 /* AI Tutor */
 .tutor-layout{display:grid;grid-template-columns:240px minmax(0,1fr);gap:24px;align-items:start}.tutor-side{display:flex;flex-direction:column;gap:10px}.tutor-side .tutor-mode{text-align:left;width:100%}.tutor-mode[aria-pressed=true]{background:#e8e3ff;color:#49339d;border-color:#cfc2ff}.tutor-side select,.tutor-chat textarea{font:inherit;border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff;color:#263550;width:100%;box-sizing:border-box}.tutor-note{font-size:13px;color:#58647b;line-height:1.55}.tutor-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.tutor-head h2{margin:0}.tutor-head small{color:#68748b}.tutor-messages{height:clamp(250px,48vh,480px);overflow-y:auto;background:#f6f7fb;border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:12px;margin:20px 0}.tutor-message{max-width:88%;border-radius:14px;padding:12px 15px;background:white;border:1px solid var(--line);overflow-wrap:anywhere;flex-shrink:0}.tutor-message.user{align-self:flex-end;background:#e8e3ff;border-color:#e0d8f7}.tutor-message small{font-weight:700;color:#6750b8}.tutor-message p{white-space:pre-wrap;margin:6px 0;line-height:1.6}.tutor-controls,.tutor-prompts,.tutor-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.tutor-controls button,.tutor-prompts button{font-size:12px;padding:7px 10px}.tutor-prompts{margin-bottom:16px}.tutor-chat textarea{resize:vertical;min-height:75px;margin:7px 0}.tutor-actions{justify-content:space-between}.tutor-actions span{font-size:13px;color:#58647b;flex:1}.tutor-actions button{margin-left:auto}@media(max-width:850px){.tutor-layout{grid-template-columns:1fr;gap:14px}.tutor-side{display:grid;grid-template-columns:1fr 1fr}.tutor-side .eyebrow,.tutor-note{grid-column:1/-1}}@media(max-width:540px){.tutor-head h2{font-size:20px}.tutor-message{max-width:95%}.tutor-messages{padding:9px}.tutor-chat{padding:14px}}
+
+/* v1.4 — course video lessons */
+.video-section{scroll-margin-top:115px}
+.video-heading p{margin-bottom:18px}
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
+.video-card{min-width:0;overflow:hidden;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px}
+.video-media,.youtube-media{position:relative;width:100%;aspect-ratio:16/10;overflow:hidden;border-radius:15px 15px 0 0}
+.video-media{background:#171b25}
+.video-preview{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.video-open{position:absolute;inset:0;border:0;width:100%;height:100%;border-radius:0;background:linear-gradient(180deg,transparent 43%,#10141c8c 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:white}
+.video-open:hover,.video-open:active{transform:none!important;filter:none!important;box-shadow:none!important;background:linear-gradient(180deg,#080b1230,#10141c9c)}
+.video-open:focus-visible{outline:3px solid #fff;outline-offset:-5px}
+.video-play-symbol{display:grid;place-items:center;background:#141827b8;border:1px solid #ffffff85;border-radius:50%;width:60px;height:60px;padding-left:4px;font-size:22px;box-shadow:0 5px 20px #0003;transition:transform .25s ease,background .25s ease}
+.video-open:hover .video-play-symbol{background:var(--purple);transform:scale(1.08)}
+.video-open-label{font-size:13px;padding:5px 12px;border-radius:9px;background:#10141caa}
+.video-duration{position:absolute;right:10px;bottom:10px;font-size:12px;font-weight:750;background:#111a;color:white;padding:3px 8px;border-radius:7px;pointer-events:none}
+.video-card-body{display:flex;flex-direction:column;align-items:flex-start;padding:16px;gap:10px;flex:1}
+.video-card-body h3{font-size:19px;margin:0 0 2px}
+.video-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.video-actions button,.youtube-link{font-size:14px;padding:10px 13px}
+.youtube-media{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:linear-gradient(135deg,#f4eaff,#f6f2ff 54%,#e5f5ee);color:var(--ink);text-decoration:none;text-align:center;padding:14px}
+.youtube-media strong{font-size:23px;letter-spacing:-.03em}
+.youtube-media>span:last-child{font-size:14px;color:var(--muted)}
+.youtube-play-symbol{display:block;line-height:1;transition:transform .25s ease;filter:drop-shadow(0 5px 9px #e5233420)}
+.youtube-media:hover .youtube-play-symbol{transform:scale(1.08)}
+.youtube-media:focus-visible{outline:3px solid var(--purple);outline-offset:-5px}
+.youtube-card small{color:var(--muted);font-size:12px}
+.youtube-card .youtube-link{margin-top:auto}
+.video-dialog{width:min(920px,calc(100vw - 32px));max-height:calc(100dvh - 32px);padding:18px;border:0;border-radius:20px;box-shadow:0 20px 80px #0f17334d;overflow:auto;color:var(--ink);background:#fff}
+.video-dialog::backdrop{background:#111827bb;backdrop-filter:blur(7px)}
+.video-dialog-head{display:flex;gap:15px;align-items:flex-start;justify-content:space-between;margin-bottom:14px}
+.video-dialog-head h2{font-size:23px;margin:0 0 4px}
+.video-dialog-head p{font-size:14px;color:var(--muted);margin:0}
+.video-dialog-close{min-width:44px;flex-shrink:0;padding:8px 12px}
+.video-dialog-screen{background:#10131b;border-radius:12px;overflow:hidden;display:grid;place-items:center}
+.video-dialog-screen video{display:block;width:100%;max-height:min(65dvh,600px);object-fit:contain}
+.video-dialog-foot{display:flex;align-items:center;justify-content:flex-end;gap:12px;margin-top:10px}
+.video-dialog-foot p{margin:0 auto 0 0;font-size:13px;color:var(--muted)}
+.video-dialog-foot button{font-size:14px;flex-shrink:0}
+body:has(.video-dialog[open]){overflow:hidden}
+@media(prefers-reduced-motion:no-preference){.video-dialog[open]{animation:view-in .25s ease both}}
+@media(max-width:650px){.video-section{scroll-margin-top:125px}.video-grid{grid-template-columns:1fr}.video-dialog{width:calc(100vw - 20px);padding:12px;max-height:calc(100dvh - 20px)}.video-dialog-head h2{font-size:19px}.video-card-body{padding:14px}.video-dialog-screen video{max-height:62dvh}.video-dialog-foot{flex-wrap:wrap}.video-dialog-foot p:empty{display:none}}
